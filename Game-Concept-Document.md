@@ -56,7 +56,9 @@
 
 * Defense towers are there to stall or block enemies, attack towers deal damage to the enemies, and resource generation towers allow players to get more fairies.
 
-* Wave managers will need to store the number of enemies for each wave for all 100 waves. They will be responsible for tracking when to spawn enemies and which enemies to spawn.
+*Projectile systems will store projectile specific information such as damage, type and speed.
+
+* Wave managers will need to store the number of enemies for each wave for all 100 waves. They will be responsible for tracking when to spawn enemies and which enemies to spawn. Spawners will have a random spawn rate to ebb and flow the pace of combat. If extra development time is found, there will be a second wave manager that is percentage based to dynamically create and spawn infinite waves of enemies. These percentages will change as the player survives longer.  
 
 * Resource management systems will be required for spawning passive income, but also for collecting resources from towers. This will also be needed for deducting resources from the players pool for upgrade payments. 
 
